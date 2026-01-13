@@ -1,0 +1,11 @@
+streamlit
+transformers
+torch
+sentence-transformers
+lightgbm
+scikit-learn
+pandas
+numpy
+plotly
+joblib
+nltk

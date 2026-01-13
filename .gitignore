@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.log
+*.csv
+*.xlsx
+results/
+training/
+Distribution_v1.png
+
+
+# OS junk
+.DS_Store
+Thumbs.db
+saved_model/
+cause_from_SAD_outputs/
